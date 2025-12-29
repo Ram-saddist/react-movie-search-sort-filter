@@ -1,0 +1,32 @@
+[
+    {
+        "id":1,
+        "name":"Dude",
+        "category":"Comedy",
+        "year":2025
+    },
+    {
+        "id":2,
+        "name":"Bahubali",
+        "category":"Historic",
+        "year":2015
+    },
+    {
+        "id":3,
+        "name":"Pokiri",
+        "category":"Action",
+        "year":2006
+    },
+    {
+        "id":4,
+        "name":"kishkindha",
+        "category":"Horror",
+        "year":2025
+    },{
+        "id":5,
+        "name":"Business man",
+        "category":"Action",
+        "year":2012
+    }
+]
+
